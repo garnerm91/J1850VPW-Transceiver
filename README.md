@@ -6,7 +6,7 @@ The PDF is the schematic and the zip file contains the fabrication files.
 Code can be found with the Rev A of this project. https://github.com/garnerm91/Arduino_J1850VPW
 
 ## BOM CHANGE!
-When I first released this project, I set R8 wrong due to a poor calculation, and I was trying to reduce the ring from L1. R8 is now 2.94K, and C7 is now 680pF. 
+When I first released this project, I set R8 wrong due to a poor calculation, and I was trying to reduce the ring from L1. R8 is now 2.94K, and C6 is now 680pF. 
 
 ## Credits
 The inspiration was taken from the Macchina M2 hardware. https://github.com/macchina/m2-hardware?tab=readme-ov-file <br>
